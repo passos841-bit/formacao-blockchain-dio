@@ -52,7 +52,7 @@ Projeto original: [formacao-blockchain-dio](https://github.com/digitalinnovation
 
 1. Abrir o Electrum em modo testnet (`electrum --testnet`, ou o atalho "Electrum Testnet" no Windows)
 2. Criar nova carteira -> "Import Bitcoin addresses or private keys"
-3. Colar a chave privada gerada pelo script (ela começa com `p2pkh:` na frente, ex: `p2pkh:cW2f...`)
+3. Colar a chave privada gerada pelo script, colocando `p2pkh:` na frente (ex: `p2pkh:cU3R...`)
 4. Pegar moedas de teste em algum faucet de testnet usando o endereço gerado
 5. Conferir a transação em um explorer de testnet e testar o envio pelo próprio Electrum
 
